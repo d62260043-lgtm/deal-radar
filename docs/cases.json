@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:22:18.517Z",
+ "updated": "2026-11-29T17:25:59.858Z",
  "items": [
   {
    "appid": "1388770",
@@ -22,6 +22,26 @@
    "url": "https://store.steampowered.com/app/373420/"
   },
   {
+   "appid": "241600",
+   "title": "Rogue Legacy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/241600/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "91",
+   "url": "https://store.steampowered.com/app/241600/"
+  },
+  {
+   "appid": "416600",
+   "title": "Full Metal Furies",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/416600/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "90",
+   "url": "https://store.steampowered.com/app/416600/"
+  },
+  {
    "appid": "632470",
    "title": "Disco Elysium - The Final Cut",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/632470/capsule_616x353.jpg",
@@ -42,6 +62,36 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
+   "appid": "690640",
+   "title": "Trine 4: The Nightmare Prince",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/690640/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "rating": "93",
+   "url": "https://store.steampowered.com/app/690640/"
+  },
+  {
+   "appid": "11200",
+   "title": "Shadowgrounds Survivor",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/11200/capsule_616x353.jpg",
+   "final": "37 руб.",
+   "initial": "249 руб.",
+   "discount": 85,
+   "rating": "62",
+   "url": "https://store.steampowered.com/app/11200/"
+  },
+  {
+   "appid": "1071870",
+   "title": "Biped",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1071870/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "460 руб.",
+   "discount": 90,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/1071870/"
+  },
+  {
    "appid": "418240",
    "title": "Shadow Tactics: Blades of the Shogun",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/418240/capsule_616x353.jpg",
@@ -60,6 +110,16 @@
    "discount": 90,
    "rating": "90",
    "url": "https://store.steampowered.com/app/552500/"
+  },
+  {
+   "appid": "1389550",
+   "title": "Mind Scanners",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1389550/capsule_616x353.jpg",
+   "final": "39 руб.",
+   "initial": "392 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/1389550/"
   },
   {
    "appid": "223730",
@@ -90,6 +150,26 @@
    "discount": 70,
    "rating": "97",
    "url": "https://store.steampowered.com/app/238460/"
+  },
+  {
+   "appid": "297920",
+   "title": "Space Colony: Steam Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/297920/capsule_616x353.jpg",
+   "final": "39 руб.",
+   "initial": "399 руб.",
+   "discount": 90,
+   "rating": "78",
+   "url": "https://store.steampowered.com/app/297920/"
+  },
+  {
+   "appid": "269710",
+   "title": "Tumblestone",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/269710/capsule_616x353.jpg",
+   "final": "112 руб.",
+   "initial": "449 руб.",
+   "discount": 75,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/269710/"
   },
   {
    "appid": "774291",
@@ -160,86 +240,6 @@
    "discount": 85,
    "rating": "82",
    "url": "https://store.steampowered.com/app/1301950/"
-  },
-  {
-   "appid": "17710",
-   "title": "Nuclear Dawn",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/17710/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "78",
-   "url": "https://store.steampowered.com/app/17710/"
-  },
-  {
-   "appid": "597700",
-   "title": "OVIVO",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/597700/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "89",
-   "url": "https://store.steampowered.com/app/597700/"
-  },
-  {
-   "appid": "220740",
-   "title": "Chaos on Deponia",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/220740/capsule_616x353.jpg",
-   "final": "79 руб.",
-   "initial": "799 руб.",
-   "discount": 90,
-   "rating": "84",
-   "url": "https://store.steampowered.com/app/220740/"
-  },
-  {
-   "appid": "234270",
-   "title": "Ken Follett's The Pillars of the Earth",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/234270/capsule_616x353.jpg",
-   "final": "79 руб.",
-   "initial": "799 руб.",
-   "discount": 90,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/234270/"
-  },
-  {
-   "appid": "332250",
-   "title": "The Next Penelope",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/332250/capsule_616x353.jpg",
-   "final": "41 руб.",
-   "initial": "419 руб.",
-   "discount": 90,
-   "rating": "75",
-   "url": "https://store.steampowered.com/app/332250/"
-  },
-  {
-   "appid": "464060",
-   "title": "RUINER",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/464060/capsule_616x353.jpg",
-   "final": "71 руб.",
-   "initial": "710 руб.",
-   "discount": 90,
-   "rating": "89",
-   "url": "https://store.steampowered.com/app/464060/"
-  },
-  {
-   "appid": "231160",
-   "title": "The Swapper",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/231160/capsule_616x353.jpg",
-   "final": "44 руб.",
-   "initial": "299 руб.",
-   "discount": 85,
-   "rating": "93",
-   "url": "https://store.steampowered.com/app/231160/"
-  },
-  {
-   "appid": "297130",
-   "title": "Titan Souls",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/297130/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "71",
-   "url": "https://store.steampowered.com/app/297130/"
   }
  ],
  "free": [
