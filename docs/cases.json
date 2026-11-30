@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-29T17:25:59.858Z",
+ "updated": "2026-11-30T21:57:54.022Z",
  "items": [
+  {
+   "appid": "571310",
+   "title": "SteamWorld Dig 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/571310/capsule_616x353.jpg",
+   "final": "43 руб.",
+   "initial": "435 руб.",
+   "discount": 90,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/571310/"
+  },
   {
    "appid": "1388770",
    "title": "Cruelty Squad",
@@ -12,14 +22,14 @@
    "url": "https://store.steampowered.com/app/1388770/"
   },
   {
-   "appid": "373420",
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/373420/capsule_616x353.jpg",
-   "final": "69 руб.",
-   "initial": "699 руб.",
+   "appid": "322190",
+   "title": "SteamWorld Heist",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/322190/capsule_616x353.jpg",
+   "final": "36 руб.",
+   "initial": "360 руб.",
    "discount": 90,
-   "rating": "86",
-   "url": "https://store.steampowered.com/app/373420/"
+   "rating": "93",
+   "url": "https://store.steampowered.com/app/322190/"
   },
   {
    "appid": "241600",
@@ -82,6 +92,26 @@
    "url": "https://store.steampowered.com/app/11200/"
   },
   {
+   "appid": "252410",
+   "title": "SteamWorld Dig",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252410/capsule_616x353.jpg",
+   "final": "25 руб.",
+   "initial": "259 руб.",
+   "discount": 90,
+   "rating": "93",
+   "url": "https://store.steampowered.com/app/252410/"
+  },
+  {
+   "appid": "1608700",
+   "title": "Soundfall",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1608700/capsule_616x353.jpg",
+   "final": "77 руб.",
+   "initial": "1100 руб.",
+   "discount": 93,
+   "rating": "73",
+   "url": "https://store.steampowered.com/app/1608700/"
+  },
+  {
    "appid": "1071870",
    "title": "Biped",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1071870/capsule_616x353.jpg",
@@ -122,16 +152,6 @@
    "url": "https://store.steampowered.com/app/1389550/"
   },
   {
-   "appid": "223730",
-   "title": "Fly'N",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/223730/capsule_616x353.jpg",
-   "final": "74 руб.",
-   "initial": "749 руб.",
-   "discount": 90,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/223730/"
-  },
-  {
    "appid": "42140",
    "title": "Hamilton's Great Adventure",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/42140/capsule_616x353.jpg",
@@ -150,6 +170,16 @@
    "discount": 70,
    "rating": "97",
    "url": "https://store.steampowered.com/app/238460/"
+  },
+  {
+   "appid": "397190",
+   "title": "Sengoku Jidai: Shadow of the Shogun",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/397190/capsule_616x353.jpg",
+   "final": "220 руб.",
+   "initial": "1100 руб.",
+   "discount": 80,
+   "rating": "72",
+   "url": "https://store.steampowered.com/app/397190/"
   },
   {
    "appid": "297920",
@@ -172,16 +202,6 @@
    "url": "https://store.steampowered.com/app/269710/"
   },
   {
-   "appid": "774291",
-   "title": "Last Man Sitting",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/774291/capsule_616x353.jpg",
-   "final": "96 руб.",
-   "initial": "385 руб.",
-   "discount": 75,
-   "rating": "79",
-   "url": "https://store.steampowered.com/app/774291/"
-  },
-  {
    "appid": "235540",
    "title": "Warhammer: End Times - Vermintide",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/235540/capsule_616x353.jpg",
@@ -190,6 +210,16 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/235540/"
+  },
+  {
+   "appid": "774291",
+   "title": "Last Man Sitting",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/774291/capsule_616x353.jpg",
+   "final": "96 руб.",
+   "initial": "385 руб.",
+   "discount": 75,
+   "rating": "79",
+   "url": "https://store.steampowered.com/app/774291/"
   },
   {
    "appid": "296550",
@@ -210,36 +240,6 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/241910/"
-  },
-  {
-   "appid": "1229580",
-   "title": "Disc Room",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1229580/capsule_616x353.jpg",
-   "final": "82 руб.",
-   "initial": "550 руб.",
-   "discount": 85,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/1229580/"
-  },
-  {
-   "appid": "248610",
-   "title": "Door Kickers",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/248610/capsule_616x353.jpg",
-   "final": "106 руб.",
-   "initial": "710 руб.",
-   "discount": 85,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/248610/"
-  },
-  {
-   "appid": "1301950",
-   "title": "Time Loader",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1301950/capsule_616x353.jpg",
-   "final": "33 руб.",
-   "initial": "220 руб.",
-   "discount": 85,
-   "rating": "82",
-   "url": "https://store.steampowered.com/app/1301950/"
   }
  ],
  "free": [
