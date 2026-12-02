@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:57:54.022Z",
+ "updated": "2026-12-02T06:32:42.415Z",
  "items": [
   {
    "appid": "571310",
@@ -20,6 +20,16 @@
    "discount": 90,
    "rating": "96",
    "url": "https://store.steampowered.com/app/1388770/"
+  },
+  {
+   "appid": "330820",
+   "title": "2064: Read Only Memories",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/330820/capsule_616x353.jpg",
+   "final": "38 руб.",
+   "initial": "385 руб.",
+   "discount": 90,
+   "rating": "83",
+   "url": "https://store.steampowered.com/app/330820/"
   },
   {
    "appid": "322190",
@@ -52,6 +62,26 @@
    "url": "https://store.steampowered.com/app/416600/"
   },
   {
+   "appid": "447820",
+   "title": "Day of Infamy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/447820/capsule_616x353.jpg",
+   "final": "72 руб.",
+   "initial": "360 руб.",
+   "discount": 80,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/447820/"
+  },
+  {
+   "appid": "1293910",
+   "title": "Read Only Memories: NEURODIVER",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1293910/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "70",
+   "url": "https://store.steampowered.com/app/1293910/"
+  },
+  {
    "appid": "632470",
    "title": "Disco Elysium - The Final Cut",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/632470/capsule_616x353.jpg",
@@ -60,6 +90,16 @@
    "discount": 75,
    "rating": "92",
    "url": "https://store.steampowered.com/app/632470/"
+  },
+  {
+   "appid": "222880",
+   "title": "INSURGENCY",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/222880/capsule_616x353.jpg",
+   "final": "36 руб.",
+   "initial": "360 руб.",
+   "discount": 90,
+   "rating": "92",
+   "url": "https://store.steampowered.com/app/222880/"
   },
   {
    "appid": "809230",
@@ -82,6 +122,16 @@
    "url": "https://store.steampowered.com/app/690640/"
   },
   {
+   "appid": "269670",
+   "title": "BADLAND: Game of the Year Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/269670/capsule_616x353.jpg",
+   "final": "41 руб.",
+   "initial": "279 руб.",
+   "discount": 85,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/269670/"
+  },
+  {
    "appid": "11200",
    "title": "Shadowgrounds Survivor",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/11200/capsule_616x353.jpg",
@@ -100,6 +150,36 @@
    "discount": 90,
    "rating": "93",
    "url": "https://store.steampowered.com/app/252410/"
+  },
+  {
+   "appid": "814680",
+   "title": "Unbound: Worlds Apart",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/814680/capsule_616x353.jpg",
+   "final": "65 руб.",
+   "initial": "435 руб.",
+   "discount": 85,
+   "rating": "82",
+   "url": "https://store.steampowered.com/app/814680/"
+  },
+  {
+   "appid": "1053710",
+   "title": "The Red Lantern",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1053710/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "rating": "84",
+   "url": "https://store.steampowered.com/app/1053710/"
+  },
+  {
+   "appid": "2510490",
+   "title": "The Crazy Hyper-Dungeon Chronicles",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2510490/capsule_616x353.jpg",
+   "final": "96 руб.",
+   "initial": "385 руб.",
+   "discount": 75,
+   "rating": "78",
+   "url": "https://store.steampowered.com/app/2510490/"
   },
   {
    "appid": "1608700",
@@ -132,6 +212,16 @@
    "url": "https://store.steampowered.com/app/418240/"
   },
   {
+   "appid": "428550",
+   "title": "Momodora: Reverie Under the Moonlight",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/428550/capsule_616x353.jpg",
+   "final": "49 руб.",
+   "initial": "249 руб.",
+   "discount": 80,
+   "rating": "92",
+   "url": "https://store.steampowered.com/app/428550/"
+  },
+  {
    "appid": "552500",
    "title": "Warhammer: Vermintide 2",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/552500/capsule_616x353.jpg",
@@ -150,96 +240,6 @@
    "discount": 90,
    "rating": "77",
    "url": "https://store.steampowered.com/app/1389550/"
-  },
-  {
-   "appid": "42140",
-   "title": "Hamilton's Great Adventure",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/42140/capsule_616x353.jpg",
-   "final": "24 руб.",
-   "initial": "249 руб.",
-   "discount": 90,
-   "rating": "69",
-   "url": "https://store.steampowered.com/app/42140/"
-  },
-  {
-   "appid": "238460",
-   "title": "BattleBlock Theater",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/238460/capsule_616x353.jpg",
-   "final": "149 руб.",
-   "initial": "499 руб.",
-   "discount": 70,
-   "rating": "97",
-   "url": "https://store.steampowered.com/app/238460/"
-  },
-  {
-   "appid": "397190",
-   "title": "Sengoku Jidai: Shadow of the Shogun",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/397190/capsule_616x353.jpg",
-   "final": "220 руб.",
-   "initial": "1100 руб.",
-   "discount": 80,
-   "rating": "72",
-   "url": "https://store.steampowered.com/app/397190/"
-  },
-  {
-   "appid": "297920",
-   "title": "Space Colony: Steam Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/297920/capsule_616x353.jpg",
-   "final": "39 руб.",
-   "initial": "399 руб.",
-   "discount": 90,
-   "rating": "78",
-   "url": "https://store.steampowered.com/app/297920/"
-  },
-  {
-   "appid": "269710",
-   "title": "Tumblestone",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/269710/capsule_616x353.jpg",
-   "final": "112 руб.",
-   "initial": "449 руб.",
-   "discount": 75,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/269710/"
-  },
-  {
-   "appid": "235540",
-   "title": "Warhammer: End Times - Vermintide",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/235540/capsule_616x353.jpg",
-   "final": "149 руб.",
-   "initial": "1499 руб.",
-   "discount": 90,
-   "rating": "83",
-   "url": "https://store.steampowered.com/app/235540/"
-  },
-  {
-   "appid": "774291",
-   "title": "Last Man Sitting",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/774291/capsule_616x353.jpg",
-   "final": "96 руб.",
-   "initial": "385 руб.",
-   "discount": 75,
-   "rating": "79",
-   "url": "https://store.steampowered.com/app/774291/"
-  },
-  {
-   "appid": "296550",
-   "title": "Niko: Through the Dream",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/296550/capsule_616x353.jpg",
-   "final": "49 руб.",
-   "initial": "499 руб.",
-   "discount": 90,
-   "rating": "69",
-   "url": "https://store.steampowered.com/app/296550/"
-  },
-  {
-   "appid": "241910",
-   "title": "Goodbye Deponia",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/241910/capsule_616x353.jpg",
-   "final": "71 руб.",
-   "initial": "710 руб.",
-   "discount": 90,
-   "rating": "83",
-   "url": "https://store.steampowered.com/app/241910/"
   }
  ],
  "free": [
