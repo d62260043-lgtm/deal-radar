@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:32:42.415Z",
+ "updated": "2026-12-03T10:58:34.355Z",
  "items": [
   {
    "appid": "571310",
@@ -22,6 +22,36 @@
    "url": "https://store.steampowered.com/app/1388770/"
   },
   {
+   "appid": "2228030",
+   "title": "Dr. Fetus Mean Meat Machine",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2228030/capsule_616x353.jpg",
+   "final": "38 руб.",
+   "initial": "385 руб.",
+   "discount": 90,
+   "rating": "55",
+   "url": "https://store.steampowered.com/app/2228030/"
+  },
+  {
+   "appid": "613470",
+   "title": "The Inner World - The Last Wind Monk",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/613470/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/613470/"
+  },
+  {
+   "appid": "940680",
+   "title": "The Textorcist: The Story of Ray Bibbia",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/940680/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/940680/"
+  },
+  {
    "appid": "330820",
    "title": "2064: Read Only Memories",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/330820/capsule_616x353.jpg",
@@ -30,6 +60,36 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/330820/"
+  },
+  {
+   "appid": "1355090",
+   "title": "RAILGRADE",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1355090/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "rating": "84",
+   "url": "https://store.steampowered.com/app/1355090/"
+  },
+  {
+   "appid": "889910",
+   "title": "Hell Pie",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/889910/capsule_616x353.jpg",
+   "final": "88 руб.",
+   "initial": "880 руб.",
+   "discount": 90,
+   "rating": "91",
+   "url": "https://store.steampowered.com/app/889910/"
+  },
+  {
+   "appid": "1045720",
+   "title": "The Coma 2: Vicious Sisters",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1045720/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "93",
+   "url": "https://store.steampowered.com/app/1045720/"
   },
   {
    "appid": "322190",
@@ -62,6 +122,36 @@
    "url": "https://store.steampowered.com/app/416600/"
   },
   {
+   "appid": "1186640",
+   "title": "Pumpkin Jack",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1186640/capsule_616x353.jpg",
+   "final": "77 руб.",
+   "initial": "1100 руб.",
+   "discount": 93,
+   "rating": "91",
+   "url": "https://store.steampowered.com/app/1186640/"
+  },
+  {
+   "appid": "290300",
+   "title": "Rebel Galaxy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/290300/capsule_616x353.jpg",
+   "final": "79 руб.",
+   "initial": "799 руб.",
+   "discount": 90,
+   "rating": "86",
+   "url": "https://store.steampowered.com/app/290300/"
+  },
+  {
+   "appid": "1141120",
+   "title": "Scarlet Hood and the Wicked Wood",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1141120/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "83",
+   "url": "https://store.steampowered.com/app/1141120/"
+  },
+  {
    "appid": "447820",
    "title": "Day of Infamy",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/447820/capsule_616x353.jpg",
@@ -80,6 +170,26 @@
    "discount": 90,
    "rating": "70",
    "url": "https://store.steampowered.com/app/1293910/"
+  },
+  {
+   "appid": "792300",
+   "title": "The Beast Inside",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/792300/capsule_616x353.jpg",
+   "final": "88 руб.",
+   "initial": "880 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/792300/"
+  },
+  {
+   "appid": "251430",
+   "title": "The Inner World",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/251430/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "87",
+   "url": "https://store.steampowered.com/app/251430/"
   },
   {
    "appid": "632470",
@@ -112,6 +222,16 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
+   "appid": "57300",
+   "title": "Amnesia: The Dark Descent",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/57300/capsule_616x353.jpg",
+   "final": "142 руб.",
+   "initial": "710 руб.",
+   "discount": 80,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/57300/"
+  },
+  {
    "appid": "690640",
    "title": "Trine 4: The Nightmare Prince",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/690640/capsule_616x353.jpg",
@@ -120,126 +240,6 @@
    "discount": 90,
    "rating": "93",
    "url": "https://store.steampowered.com/app/690640/"
-  },
-  {
-   "appid": "269670",
-   "title": "BADLAND: Game of the Year Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/269670/capsule_616x353.jpg",
-   "final": "41 руб.",
-   "initial": "279 руб.",
-   "discount": 85,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/269670/"
-  },
-  {
-   "appid": "11200",
-   "title": "Shadowgrounds Survivor",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/11200/capsule_616x353.jpg",
-   "final": "37 руб.",
-   "initial": "249 руб.",
-   "discount": 85,
-   "rating": "62",
-   "url": "https://store.steampowered.com/app/11200/"
-  },
-  {
-   "appid": "252410",
-   "title": "SteamWorld Dig",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252410/capsule_616x353.jpg",
-   "final": "25 руб.",
-   "initial": "259 руб.",
-   "discount": 90,
-   "rating": "93",
-   "url": "https://store.steampowered.com/app/252410/"
-  },
-  {
-   "appid": "814680",
-   "title": "Unbound: Worlds Apart",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/814680/capsule_616x353.jpg",
-   "final": "65 руб.",
-   "initial": "435 руб.",
-   "discount": 85,
-   "rating": "82",
-   "url": "https://store.steampowered.com/app/814680/"
-  },
-  {
-   "appid": "1053710",
-   "title": "The Red Lantern",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1053710/capsule_616x353.jpg",
-   "final": "46 руб.",
-   "initial": "465 руб.",
-   "discount": 90,
-   "rating": "84",
-   "url": "https://store.steampowered.com/app/1053710/"
-  },
-  {
-   "appid": "2510490",
-   "title": "The Crazy Hyper-Dungeon Chronicles",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2510490/capsule_616x353.jpg",
-   "final": "96 руб.",
-   "initial": "385 руб.",
-   "discount": 75,
-   "rating": "78",
-   "url": "https://store.steampowered.com/app/2510490/"
-  },
-  {
-   "appid": "1608700",
-   "title": "Soundfall",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1608700/capsule_616x353.jpg",
-   "final": "77 руб.",
-   "initial": "1100 руб.",
-   "discount": 93,
-   "rating": "73",
-   "url": "https://store.steampowered.com/app/1608700/"
-  },
-  {
-   "appid": "1071870",
-   "title": "Biped",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1071870/capsule_616x353.jpg",
-   "final": "46 руб.",
-   "initial": "460 руб.",
-   "discount": 90,
-   "rating": "89",
-   "url": "https://store.steampowered.com/app/1071870/"
-  },
-  {
-   "appid": "418240",
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/418240/capsule_616x353.jpg",
-   "final": "150 руб.",
-   "initial": "1500 руб.",
-   "discount": 90,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/418240/"
-  },
-  {
-   "appid": "428550",
-   "title": "Momodora: Reverie Under the Moonlight",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/428550/capsule_616x353.jpg",
-   "final": "49 руб.",
-   "initial": "249 руб.",
-   "discount": 80,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/428550/"
-  },
-  {
-   "appid": "552500",
-   "title": "Warhammer: Vermintide 2",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/552500/capsule_616x353.jpg",
-   "final": "149 руб.",
-   "initial": "1499 руб.",
-   "discount": 90,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/552500/"
-  },
-  {
-   "appid": "1389550",
-   "title": "Mind Scanners",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1389550/capsule_616x353.jpg",
-   "final": "39 руб.",
-   "initial": "392 руб.",
-   "discount": 90,
-   "rating": "77",
-   "url": "https://store.steampowered.com/app/1389550/"
   }
  ],
  "free": [
