@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:43:07.610Z",
+ "updated": "2026-12-05T17:44:42.822Z",
  "items": [
   {
    "appid": "2686570",
@@ -8,7 +8,7 @@
    "final": "977 руб.",
    "initial": "1150 руб.",
    "discount": 15,
-   "rating": "97",
+   "rating": "98",
    "url": "https://store.steampowered.com/app/2686570/"
   },
   {
@@ -50,6 +50,16 @@
    "discount": 93,
    "rating": "82",
    "url": "https://store.steampowered.com/app/617480/"
+  },
+  {
+   "appid": "396900",
+   "title": "GRIP: Combat Racing",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/396900/capsule_616x353.jpg",
+   "final": "51 руб.",
+   "initial": "515 руб.",
+   "discount": 90,
+   "rating": "87",
+   "url": "https://store.steampowered.com/app/396900/"
   },
   {
    "appid": "893680",
@@ -110,6 +120,26 @@
    "discount": 85,
    "rating": "88",
    "url": "https://store.steampowered.com/app/870780/"
+  },
+  {
+   "appid": "1119980",
+   "title": "In Sound Mind",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1119980/capsule_616x353.jpg",
+   "final": "52 руб.",
+   "initial": "529 руб.",
+   "discount": 90,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/1119980/"
+  },
+  {
+   "appid": "1668190",
+   "title": "Once Upon a Jester",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1668190/capsule_616x353.jpg",
+   "final": "120 руб.",
+   "initial": "600 руб.",
+   "discount": 80,
+   "rating": "99",
+   "url": "https://store.steampowered.com/app/1668190/"
   },
   {
    "appid": "2228030",
@@ -210,36 +240,6 @@
    "discount": 90,
    "rating": "90",
    "url": "https://store.steampowered.com/app/416600/"
-  },
-  {
-   "appid": "1186640",
-   "title": "Pumpkin Jack",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1186640/capsule_616x353.jpg",
-   "final": "77 руб.",
-   "initial": "1100 руб.",
-   "discount": 93,
-   "rating": "91",
-   "url": "https://store.steampowered.com/app/1186640/"
-  },
-  {
-   "appid": "546560",
-   "title": "Half-Life: Alyx",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/546560/capsule_616x353.jpg",
-   "final": "662,50 руб.",
-   "initial": "2650 руб.",
-   "discount": 75,
-   "rating": "98",
-   "url": "https://store.steampowered.com/app/546560/"
-  },
-  {
-   "appid": "221260",
-   "title": "Little Inferno",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/221260/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/221260/"
   }
  ],
  "free": [
