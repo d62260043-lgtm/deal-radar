@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-05T17:44:42.822Z",
+ "updated": "2026-12-06T17:39:01.109Z",
  "items": [
-  {
-   "appid": "2686570",
-   "title": "Waltz and Jam",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2686570/capsule_616x353.jpg",
-   "final": "977 руб.",
-   "initial": "1150 руб.",
-   "discount": 15,
-   "rating": "98",
-   "url": "https://store.steampowered.com/app/2686570/"
-  },
-  {
-   "appid": "40800",
-   "title": "Super Meat Boy",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/40800/capsule_616x353.jpg",
-   "final": "23 руб.",
-   "initial": "299 руб.",
-   "discount": 92,
-   "rating": "93",
-   "url": "https://store.steampowered.com/app/40800/"
-  },
   {
    "appid": "247080",
    "title": "Crypt of the NecroDancer",
@@ -40,6 +20,16 @@
    "discount": 80,
    "rating": "96",
    "url": "https://store.steampowered.com/app/391540/"
+  },
+  {
+   "appid": "1267540",
+   "title": "WRC 9 FIA World Rally Championship",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1267540/capsule_616x353.jpg",
+   "final": "59 руб.",
+   "initial": "599 руб.",
+   "discount": 90,
+   "rating": "79",
+   "url": "https://store.steampowered.com/app/1267540/"
   },
   {
    "appid": "617480",
@@ -82,6 +72,16 @@
    "url": "https://store.steampowered.com/app/979110/"
   },
   {
+   "appid": "1681430",
+   "title": "RoboCop: Rogue City",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1681430/capsule_616x353.jpg",
+   "final": "169 руб.",
+   "initial": "1699 руб.",
+   "discount": 90,
+   "rating": "86",
+   "url": "https://store.steampowered.com/app/1681430/"
+  },
+  {
    "appid": "1386870",
    "title": "Wraith: The Oblivion - Afterlife",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1386870/capsule_616x353.jpg",
@@ -90,6 +90,16 @@
    "discount": 90,
    "rating": "60",
    "url": "https://store.steampowered.com/app/1386870/"
+  },
+  {
+   "appid": "1135910",
+   "title": "Hunting Simulator 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1135910/capsule_616x353.jpg",
+   "final": "59 руб.",
+   "initial": "1199 руб.",
+   "discount": 95,
+   "rating": "70",
+   "url": "https://store.steampowered.com/app/1135910/"
   },
   {
    "appid": "108710",
@@ -102,6 +112,26 @@
    "url": "https://store.steampowered.com/app/108710/"
   },
   {
+   "appid": "1658920",
+   "title": "Crown Wars: The Black Prince",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1658920/capsule_616x353.jpg",
+   "final": "109 руб.",
+   "initial": "2199 руб.",
+   "discount": 95,
+   "rating": "60",
+   "url": "https://store.steampowered.com/app/1658920/"
+  },
+  {
+   "appid": "1122340",
+   "title": "Chef Life: A Restaurant Simulator",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1122340/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/1122340/"
+  },
+  {
    "appid": "571310",
    "title": "SteamWorld Dig 2",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/571310/capsule_616x353.jpg",
@@ -112,6 +142,16 @@
    "url": "https://store.steampowered.com/app/571310/"
   },
   {
+   "appid": "914010",
+   "title": "Train Station Renovation",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/914010/capsule_616x353.jpg",
+   "final": "54 руб.",
+   "initial": "680 руб.",
+   "discount": 92,
+   "rating": "84",
+   "url": "https://store.steampowered.com/app/914010/"
+  },
+  {
    "appid": "870780",
    "title": "Control Ultimate Edition",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/870780/capsule_616x353.jpg",
@@ -120,6 +160,16 @@
    "discount": 85,
    "rating": "88",
    "url": "https://store.steampowered.com/app/870780/"
+  },
+  {
+   "appid": "1069690",
+   "title": "Rogue Lords",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1069690/capsule_616x353.jpg",
+   "final": "49 руб.",
+   "initial": "499 руб.",
+   "discount": 90,
+   "rating": "71",
+   "url": "https://store.steampowered.com/app/1069690/"
   },
   {
    "appid": "1119980",
@@ -140,6 +190,16 @@
    "discount": 80,
    "rating": "99",
    "url": "https://store.steampowered.com/app/1668190/"
+  },
+  {
+   "appid": "1462810",
+   "title": "WRC 10 FIA World Rally Championship",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1462810/capsule_616x353.jpg",
+   "final": "109 руб.",
+   "initial": "1099 руб.",
+   "discount": 90,
+   "rating": "75",
+   "url": "https://store.steampowered.com/app/1462810/"
   },
   {
    "appid": "2228030",
@@ -180,66 +240,6 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/330820/"
-  },
-  {
-   "appid": "1355090",
-   "title": "RAILGRADE",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1355090/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "rating": "84",
-   "url": "https://store.steampowered.com/app/1355090/"
-  },
-  {
-   "appid": "889910",
-   "title": "Hell Pie",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/889910/capsule_616x353.jpg",
-   "final": "88 руб.",
-   "initial": "880 руб.",
-   "discount": 90,
-   "rating": "91",
-   "url": "https://store.steampowered.com/app/889910/"
-  },
-  {
-   "appid": "1045720",
-   "title": "The Coma 2: Vicious Sisters",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1045720/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "93",
-   "url": "https://store.steampowered.com/app/1045720/"
-  },
-  {
-   "appid": "322190",
-   "title": "SteamWorld Heist",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/322190/capsule_616x353.jpg",
-   "final": "36 руб.",
-   "initial": "360 руб.",
-   "discount": 90,
-   "rating": "93",
-   "url": "https://store.steampowered.com/app/322190/"
-  },
-  {
-   "appid": "241600",
-   "title": "Rogue Legacy",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/241600/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "91",
-   "url": "https://store.steampowered.com/app/241600/"
-  },
-  {
-   "appid": "416600",
-   "title": "Full Metal Furies",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/416600/capsule_616x353.jpg",
-   "final": "71 руб.",
-   "initial": "710 руб.",
-   "discount": 90,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/416600/"
   }
  ],
  "free": [
