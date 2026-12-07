@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:39:01.109Z",
+ "updated": "2026-12-07T22:28:59.551Z",
  "items": [
   {
    "appid": "247080",
@@ -10,6 +10,36 @@
    "discount": 90,
    "rating": "95",
    "url": "https://store.steampowered.com/app/247080/"
+  },
+  {
+   "appid": "421740",
+   "title": "Goetia",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/421740/capsule_616x353.jpg",
+   "final": "34 руб.",
+   "initial": "349 руб.",
+   "discount": 90,
+   "rating": "76",
+   "url": "https://store.steampowered.com/app/421740/"
+  },
+  {
+   "appid": "23490",
+   "title": "Tropico 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/23490/capsule_616x353.jpg",
+   "final": "109 руб.",
+   "initial": "1099 руб.",
+   "discount": 90,
+   "rating": "90",
+   "url": "https://store.steampowered.com/app/23490/"
+  },
+  {
+   "appid": "2103680",
+   "title": "Mediterranea Inferno",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2103680/capsule_616x353.jpg",
+   "final": "82 руб.",
+   "initial": "550 руб.",
+   "discount": 85,
+   "rating": "96",
+   "url": "https://store.steampowered.com/app/2103680/"
   },
   {
    "appid": "391540",
@@ -32,6 +62,16 @@
    "url": "https://store.steampowered.com/app/1267540/"
   },
   {
+   "appid": "761620",
+   "title": "Beholder 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/761620/capsule_616x353.jpg",
+   "final": "65 руб.",
+   "initial": "650 руб.",
+   "discount": 90,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/761620/"
+  },
+  {
    "appid": "617480",
    "title": "Tower of Time",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/617480/capsule_616x353.jpg",
@@ -52,6 +92,26 @@
    "url": "https://store.steampowered.com/app/396900/"
   },
   {
+   "appid": "1175840",
+   "title": "Whateverland",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1175840/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "86",
+   "url": "https://store.steampowered.com/app/1175840/"
+  },
+  {
+   "appid": "916350",
+   "title": "Saturnalia",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/916350/capsule_616x353.jpg",
+   "final": "180 руб.",
+   "initial": "1200 руб.",
+   "discount": 85,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/916350/"
+  },
+  {
    "appid": "893680",
    "title": "Project Warlock",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/893680/capsule_616x353.jpg",
@@ -60,6 +120,16 @@
    "discount": 90,
    "rating": "87",
    "url": "https://store.steampowered.com/app/893680/"
+  },
+  {
+   "appid": "301840",
+   "title": "City of Brass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/301840/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/301840/"
   },
   {
    "appid": "979110",
@@ -72,6 +142,36 @@
    "url": "https://store.steampowered.com/app/979110/"
   },
   {
+   "appid": "1077970",
+   "title": "Dry Drowning",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1077970/capsule_616x353.jpg",
+   "final": "43 руб.",
+   "initial": "435 руб.",
+   "discount": 90,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/1077970/"
+  },
+  {
+   "appid": "1867510",
+   "title": "WrestleQuest",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1867510/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "rating": "76",
+   "url": "https://store.steampowered.com/app/1867510/"
+  },
+  {
+   "appid": "979310",
+   "title": "Disjunction",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/979310/capsule_616x353.jpg",
+   "final": "37 руб.",
+   "initial": "372 руб.",
+   "discount": 90,
+   "rating": "72",
+   "url": "https://store.steampowered.com/app/979310/"
+  },
+  {
    "appid": "1681430",
    "title": "RoboCop: Rogue City",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1681430/capsule_616x353.jpg",
@@ -80,6 +180,16 @@
    "discount": 90,
    "rating": "86",
    "url": "https://store.steampowered.com/app/1681430/"
+  },
+  {
+   "appid": "556740",
+   "title": "LEGRAND LEGACY: Tale of the Fatebounds",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/556740/capsule_616x353.jpg",
+   "final": "84 руб.",
+   "initial": "849 руб.",
+   "discount": 90,
+   "rating": "67",
+   "url": "https://store.steampowered.com/app/556740/"
   },
   {
    "appid": "1386870",
@@ -122,124 +232,14 @@
    "url": "https://store.steampowered.com/app/1658920/"
   },
   {
-   "appid": "1122340",
-   "title": "Chef Life: A Restaurant Simulator",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1122340/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/1122340/"
-  },
-  {
-   "appid": "571310",
-   "title": "SteamWorld Dig 2",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/571310/capsule_616x353.jpg",
-   "final": "43 руб.",
-   "initial": "435 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/571310/"
-  },
-  {
-   "appid": "914010",
-   "title": "Train Station Renovation",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/914010/capsule_616x353.jpg",
-   "final": "54 руб.",
-   "initial": "680 руб.",
-   "discount": 92,
-   "rating": "84",
-   "url": "https://store.steampowered.com/app/914010/"
-  },
-  {
-   "appid": "870780",
-   "title": "Control Ultimate Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/870780/capsule_616x353.jpg",
-   "final": "224 руб.",
-   "initial": "1499 руб.",
+   "appid": "717560",
+   "title": "Lucifer Within Us",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/717560/capsule_616x353.jpg",
+   "final": "128 руб.",
+   "initial": "855 руб.",
    "discount": 85,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/870780/"
-  },
-  {
-   "appid": "1069690",
-   "title": "Rogue Lords",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1069690/capsule_616x353.jpg",
-   "final": "49 руб.",
-   "initial": "499 руб.",
-   "discount": 90,
-   "rating": "71",
-   "url": "https://store.steampowered.com/app/1069690/"
-  },
-  {
-   "appid": "1119980",
-   "title": "In Sound Mind",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1119980/capsule_616x353.jpg",
-   "final": "52 руб.",
-   "initial": "529 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/1119980/"
-  },
-  {
-   "appid": "1668190",
-   "title": "Once Upon a Jester",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1668190/capsule_616x353.jpg",
-   "final": "120 руб.",
-   "initial": "600 руб.",
-   "discount": 80,
-   "rating": "99",
-   "url": "https://store.steampowered.com/app/1668190/"
-  },
-  {
-   "appid": "1462810",
-   "title": "WRC 10 FIA World Rally Championship",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1462810/capsule_616x353.jpg",
-   "final": "109 руб.",
-   "initial": "1099 руб.",
-   "discount": 90,
-   "rating": "75",
-   "url": "https://store.steampowered.com/app/1462810/"
-  },
-  {
-   "appid": "2228030",
-   "title": "Dr. Fetus Mean Meat Machine",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2228030/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "55",
-   "url": "https://store.steampowered.com/app/2228030/"
-  },
-  {
-   "appid": "613470",
-   "title": "The Inner World - The Last Wind Monk",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/613470/capsule_616x353.jpg",
-   "final": "71 руб.",
-   "initial": "710 руб.",
-   "discount": 90,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/613470/"
-  },
-  {
-   "appid": "940680",
-   "title": "The Textorcist: The Story of Ray Bibbia",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/940680/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "85",
-   "url": "https://store.steampowered.com/app/940680/"
-  },
-  {
-   "appid": "330820",
-   "title": "2064: Read Only Memories",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/330820/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "83",
-   "url": "https://store.steampowered.com/app/330820/"
+   "rating": "73",
+   "url": "https://store.steampowered.com/app/717560/"
   }
  ],
  "free": [
