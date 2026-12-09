@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-07T22:28:59.551Z",
+ "updated": "2026-12-09T23:53:11.915Z",
  "items": [
+  {
+   "appid": "1371690",
+   "title": "GRAVEN",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1371690/capsule_616x353.jpg",
+   "final": "157 руб.",
+   "initial": "1050 руб.",
+   "discount": 85,
+   "rating": "54",
+   "url": "https://store.steampowered.com/app/1371690/"
+  },
+  {
+   "appid": "1815570",
+   "title": "Aces and Adventures",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1815570/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/1815570/"
+  },
+  {
+   "appid": "242110",
+   "title": "Joe Danger 2: The Movie",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/242110/capsule_616x353.jpg",
+   "final": "29 руб.",
+   "initial": "299 руб.",
+   "discount": 90,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/242110/"
+  },
+  {
+   "appid": "699170",
+   "title": "Fell Seal: Arbiter's Mark",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/699170/capsule_616x353.jpg",
+   "final": "130 руб.",
+   "initial": "1300 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/699170/"
+  },
+  {
+   "appid": "626660",
+   "title": "Flipping Death",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/626660/capsule_616x353.jpg",
+   "final": "26 руб.",
+   "initial": "435 руб.",
+   "discount": 94,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/626660/"
+  },
+  {
+   "appid": "990630",
+   "title": "The Last Campfire",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/990630/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "550 руб.",
+   "discount": 90,
+   "rating": "97",
+   "url": "https://store.steampowered.com/app/990630/"
+  },
+  {
+   "appid": "1726120",
+   "title": "Cursed to Golf",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1726120/capsule_616x353.jpg",
+   "final": "43 руб.",
+   "initial": "435 руб.",
+   "discount": 90,
+   "rating": "70",
+   "url": "https://store.steampowered.com/app/1726120/"
+  },
+  {
+   "appid": "1229240",
+   "title": "Chained Echoes",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1229240/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/1229240/"
+  },
+  {
+   "appid": "1095120",
+   "title": "Helheim Hassle",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1095120/capsule_616x353.jpg",
+   "final": "42 руб.",
+   "initial": "710 руб.",
+   "discount": 94,
+   "rating": "90",
+   "url": "https://store.steampowered.com/app/1095120/"
+  },
+  {
+   "appid": "1158890",
+   "title": "White Shadows",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1158890/capsule_616x353.jpg",
+   "final": "26 руб.",
+   "initial": "435 руб.",
+   "discount": 94,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/1158890/"
+  },
+  {
+   "appid": "64000",
+   "title": "Men of War: Assault Squad",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/64000/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/64000/"
+  },
+  {
+   "appid": "1087760",
+   "title": "The Gunk",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1087760/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/1087760/"
+  },
+  {
+   "appid": "410710",
+   "title": "System Shock: Enhanced Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/410710/capsule_616x353.jpg",
+   "final": "37 руб.",
+   "initial": "249 руб.",
+   "discount": 85,
+   "rating": "91",
+   "url": "https://store.steampowered.com/app/410710/"
+  },
+  {
+   "appid": "2060870",
+   "title": "Invincible Presents: Atom Eve",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2060870/capsule_616x353.jpg",
+   "final": "38 руб.",
+   "initial": "385 руб.",
+   "discount": 90,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/2060870/"
+  },
+  {
+   "appid": "1823930",
+   "title": "Wavetale",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1823930/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/1823930/"
+  },
   {
    "appid": "247080",
    "title": "Crypt of the NecroDancer",
@@ -10,6 +160,66 @@
    "discount": 90,
    "rating": "95",
    "url": "https://store.steampowered.com/app/247080/"
+  },
+  {
+   "appid": "3170",
+   "title": "King's Bounty: Armored Princess",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3170/capsule_616x353.jpg",
+   "final": "69 руб.",
+   "initial": "465 руб.",
+   "discount": 85,
+   "rating": "91",
+   "url": "https://store.steampowered.com/app/3170/"
+  },
+  {
+   "appid": "1082430",
+   "title": "Before Your Eyes",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1082430/capsule_616x353.jpg",
+   "final": "38 руб.",
+   "initial": "385 руб.",
+   "discount": 90,
+   "rating": "98",
+   "url": "https://store.steampowered.com/app/1082430/"
+  },
+  {
+   "appid": "454410",
+   "title": "GIGA WRECKER",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/454410/capsule_616x353.jpg",
+   "final": "41 руб.",
+   "initial": "419 руб.",
+   "discount": 90,
+   "rating": "76",
+   "url": "https://store.steampowered.com/app/454410/"
+  },
+  {
+   "appid": "337480",
+   "title": "Zombie Vikings",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/337480/capsule_616x353.jpg",
+   "final": "27 руб.",
+   "initial": "279 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/337480/"
+  },
+  {
+   "appid": "7830",
+   "title": "Men of War",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/7830/capsule_616x353.jpg",
+   "final": "36 руб.",
+   "initial": "240 руб.",
+   "discount": 85,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/7830/"
+  },
+  {
+   "appid": "15320",
+   "title": "IL-2 Sturmovik: 1946",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/15320/capsule_616x353.jpg",
+   "final": "93 руб.",
+   "initial": "465 руб.",
+   "discount": 80,
+   "rating": "87",
+   "url": "https://store.steampowered.com/app/15320/"
   },
   {
    "appid": "421740",
@@ -22,224 +232,14 @@
    "url": "https://store.steampowered.com/app/421740/"
   },
   {
-   "appid": "23490",
-   "title": "Tropico 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/23490/capsule_616x353.jpg",
-   "final": "109 руб.",
-   "initial": "1099 руб.",
-   "discount": 90,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/23490/"
-  },
-  {
-   "appid": "2103680",
-   "title": "Mediterranea Inferno",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2103680/capsule_616x353.jpg",
-   "final": "82 руб.",
-   "initial": "550 руб.",
-   "discount": 85,
-   "rating": "96",
-   "url": "https://store.steampowered.com/app/2103680/"
-  },
-  {
-   "appid": "391540",
-   "title": "Undertale",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/391540/capsule_616x353.jpg",
-   "final": "49 руб.",
-   "initial": "249 руб.",
-   "discount": 80,
-   "rating": "96",
-   "url": "https://store.steampowered.com/app/391540/"
-  },
-  {
-   "appid": "1267540",
-   "title": "WRC 9 FIA World Rally Championship",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1267540/capsule_616x353.jpg",
-   "final": "59 руб.",
-   "initial": "599 руб.",
-   "discount": 90,
-   "rating": "79",
-   "url": "https://store.steampowered.com/app/1267540/"
-  },
-  {
-   "appid": "761620",
-   "title": "Beholder 2",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/761620/capsule_616x353.jpg",
-   "final": "65 руб.",
-   "initial": "650 руб.",
-   "discount": 90,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/761620/"
-  },
-  {
-   "appid": "617480",
-   "title": "Tower of Time",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/617480/capsule_616x353.jpg",
-   "final": "56 руб.",
-   "initial": "800 руб.",
-   "discount": 93,
-   "rating": "82",
-   "url": "https://store.steampowered.com/app/617480/"
-  },
-  {
-   "appid": "396900",
-   "title": "GRIP: Combat Racing",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/396900/capsule_616x353.jpg",
-   "final": "51 руб.",
-   "initial": "515 руб.",
-   "discount": 90,
-   "rating": "87",
-   "url": "https://store.steampowered.com/app/396900/"
-  },
-  {
-   "appid": "1175840",
-   "title": "Whateverland",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1175840/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "86",
-   "url": "https://store.steampowered.com/app/1175840/"
-  },
-  {
-   "appid": "916350",
-   "title": "Saturnalia",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/916350/capsule_616x353.jpg",
-   "final": "180 руб.",
+   "appid": "673880",
+   "title": "Warhammer 40,000: Mechanicus",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/673880/capsule_616x353.jpg",
+   "final": "120 руб.",
    "initial": "1200 руб.",
-   "discount": 85,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/916350/"
-  },
-  {
-   "appid": "893680",
-   "title": "Project Warlock",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/893680/capsule_616x353.jpg",
-   "final": "40 руб.",
-   "initial": "400 руб.",
    "discount": 90,
-   "rating": "87",
-   "url": "https://store.steampowered.com/app/893680/"
-  },
-  {
-   "appid": "301840",
-   "title": "City of Brass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/301840/capsule_616x353.jpg",
-   "final": "71 руб.",
-   "initial": "710 руб.",
-   "discount": 90,
-   "rating": "77",
-   "url": "https://store.steampowered.com/app/301840/"
-  },
-  {
-   "appid": "979110",
-   "title": "Space Haven",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/979110/capsule_616x353.jpg",
-   "final": "169 руб.",
-   "initial": "499 руб.",
-   "discount": 66,
-   "rating": "84",
-   "url": "https://store.steampowered.com/app/979110/"
-  },
-  {
-   "appid": "1077970",
-   "title": "Dry Drowning",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1077970/capsule_616x353.jpg",
-   "final": "43 руб.",
-   "initial": "435 руб.",
-   "discount": 90,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/1077970/"
-  },
-  {
-   "appid": "1867510",
-   "title": "WrestleQuest",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1867510/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "rating": "76",
-   "url": "https://store.steampowered.com/app/1867510/"
-  },
-  {
-   "appid": "979310",
-   "title": "Disjunction",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/979310/capsule_616x353.jpg",
-   "final": "37 руб.",
-   "initial": "372 руб.",
-   "discount": 90,
-   "rating": "72",
-   "url": "https://store.steampowered.com/app/979310/"
-  },
-  {
-   "appid": "1681430",
-   "title": "RoboCop: Rogue City",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1681430/capsule_616x353.jpg",
-   "final": "169 руб.",
-   "initial": "1699 руб.",
-   "discount": 90,
-   "rating": "86",
-   "url": "https://store.steampowered.com/app/1681430/"
-  },
-  {
-   "appid": "556740",
-   "title": "LEGRAND LEGACY: Tale of the Fatebounds",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/556740/capsule_616x353.jpg",
-   "final": "84 руб.",
-   "initial": "849 руб.",
-   "discount": 90,
-   "rating": "67",
-   "url": "https://store.steampowered.com/app/556740/"
-  },
-  {
-   "appid": "1386870",
-   "title": "Wraith: The Oblivion - Afterlife",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1386870/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "60",
-   "url": "https://store.steampowered.com/app/1386870/"
-  },
-  {
-   "appid": "1135910",
-   "title": "Hunting Simulator 2",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1135910/capsule_616x353.jpg",
-   "final": "59 руб.",
-   "initial": "1199 руб.",
-   "discount": 95,
-   "rating": "70",
-   "url": "https://store.steampowered.com/app/1135910/"
-  },
-  {
-   "appid": "108710",
-   "title": "Alan Wake",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/108710/capsule_616x353.jpg",
-   "final": "82 руб.",
-   "initial": "549 руб.",
-   "discount": 85,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/108710/"
-  },
-  {
-   "appid": "1658920",
-   "title": "Crown Wars: The Black Prince",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1658920/capsule_616x353.jpg",
-   "final": "109 руб.",
-   "initial": "2199 руб.",
-   "discount": 95,
-   "rating": "60",
-   "url": "https://store.steampowered.com/app/1658920/"
-  },
-  {
-   "appid": "717560",
-   "title": "Lucifer Within Us",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/717560/capsule_616x353.jpg",
-   "final": "128 руб.",
-   "initial": "855 руб.",
-   "discount": 85,
-   "rating": "73",
-   "url": "https://store.steampowered.com/app/717560/"
+   "rating": "92",
+   "url": "https://store.steampowered.com/app/673880/"
   }
  ],
  "free": [
