@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T23:53:11.915Z",
+ "updated": "2026-12-11T02:20:00.191Z",
  "items": [
+  {
+   "appid": "376300",
+   "title": "GUILTY GEAR Xrd -SIGN-",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/376300/capsule_616x353.jpg",
+   "final": "49 руб.",
+   "initial": "499 руб.",
+   "discount": 90,
+   "rating": "92",
+   "url": "https://store.steampowered.com/app/376300/"
+  },
   {
    "appid": "1371690",
    "title": "GRAVEN",
@@ -30,6 +40,16 @@
    "discount": 90,
    "rating": "81",
    "url": "https://store.steampowered.com/app/242110/"
+  },
+  {
+   "appid": "1608230",
+   "title": "Planet of Lana",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1608230/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "93",
+   "url": "https://store.steampowered.com/app/1608230/"
   },
   {
    "appid": "699170",
@@ -62,6 +82,16 @@
    "url": "https://store.steampowered.com/app/990630/"
   },
   {
+   "appid": "1282100",
+   "title": "Remnant II",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1282100/capsule_616x353.jpg",
+   "final": "286 руб.",
+   "initial": "2869 руб.",
+   "discount": 90,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/1282100/"
+  },
+  {
    "appid": "1726120",
    "title": "Cursed to Golf",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1726120/capsule_616x353.jpg",
@@ -70,6 +100,26 @@
    "discount": 90,
    "rating": "70",
    "url": "https://store.steampowered.com/app/1726120/"
+  },
+  {
+   "appid": "544750",
+   "title": "Soul Calibur VI",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/544750/capsule_616x353.jpg",
+   "final": "199 руб.",
+   "initial": "1999 руб.",
+   "discount": 90,
+   "rating": "83",
+   "url": "https://store.steampowered.com/app/544750/"
+  },
+  {
+   "appid": "1730080",
+   "title": "Beyond the Long Night",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1730080/capsule_616x353.jpg",
+   "final": "65 руб.",
+   "initial": "650 руб.",
+   "discount": 90,
+   "rating": "67",
+   "url": "https://store.steampowered.com/app/1730080/"
   },
   {
    "appid": "1229240",
@@ -152,6 +202,16 @@
    "url": "https://store.steampowered.com/app/1823930/"
   },
   {
+   "appid": "351970",
+   "title": "Tales of Zestiria",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/351970/capsule_616x353.jpg",
+   "final": "99 руб.",
+   "initial": "999 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/351970/"
+  },
+  {
    "appid": "247080",
    "title": "Crypt of the NecroDancer",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/247080/capsule_616x353.jpg",
@@ -172,74 +232,14 @@
    "url": "https://store.steampowered.com/app/3170/"
   },
   {
-   "appid": "1082430",
-   "title": "Before Your Eyes",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1082430/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
+   "appid": "557520",
+   "title": "Torn",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/557520/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
    "discount": 90,
-   "rating": "98",
-   "url": "https://store.steampowered.com/app/1082430/"
-  },
-  {
-   "appid": "454410",
-   "title": "GIGA WRECKER",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/454410/capsule_616x353.jpg",
-   "final": "41 руб.",
-   "initial": "419 руб.",
-   "discount": 90,
-   "rating": "76",
-   "url": "https://store.steampowered.com/app/454410/"
-  },
-  {
-   "appid": "337480",
-   "title": "Zombie Vikings",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/337480/capsule_616x353.jpg",
-   "final": "27 руб.",
-   "initial": "279 руб.",
-   "discount": 90,
-   "rating": "77",
-   "url": "https://store.steampowered.com/app/337480/"
-  },
-  {
-   "appid": "7830",
-   "title": "Men of War",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/7830/capsule_616x353.jpg",
-   "final": "36 руб.",
-   "initial": "240 руб.",
-   "discount": 85,
-   "rating": "85",
-   "url": "https://store.steampowered.com/app/7830/"
-  },
-  {
-   "appid": "15320",
-   "title": "IL-2 Sturmovik: 1946",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/15320/capsule_616x353.jpg",
-   "final": "93 руб.",
-   "initial": "465 руб.",
-   "discount": 80,
-   "rating": "87",
-   "url": "https://store.steampowered.com/app/15320/"
-  },
-  {
-   "appid": "421740",
-   "title": "Goetia",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/421740/capsule_616x353.jpg",
-   "final": "34 руб.",
-   "initial": "349 руб.",
-   "discount": 90,
-   "rating": "76",
-   "url": "https://store.steampowered.com/app/421740/"
-  },
-  {
-   "appid": "673880",
-   "title": "Warhammer 40,000: Mechanicus",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/673880/capsule_616x353.jpg",
-   "final": "120 руб.",
-   "initial": "1200 руб.",
-   "discount": 90,
-   "rating": "92",
-   "url": "https://store.steampowered.com/app/673880/"
+   "rating": "60",
+   "url": "https://store.steampowered.com/app/557520/"
   }
  ],
  "free": [
