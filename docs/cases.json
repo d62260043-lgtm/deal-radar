@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:09:23.531Z",
+ "updated": "2026-12-13T00:52:58.592Z",
  "items": [
   {
    "appid": "376300",
@@ -12,16 +12,6 @@
    "url": "https://store.steampowered.com/app/376300/"
   },
   {
-   "appid": "1371690",
-   "title": "GRAVEN",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1371690/capsule_616x353.jpg",
-   "final": "157 руб.",
-   "initial": "1050 руб.",
-   "discount": 85,
-   "rating": "54",
-   "url": "https://store.steampowered.com/app/1371690/"
-  },
-  {
    "appid": "1815570",
    "title": "Aces and Adventures",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1815570/capsule_616x353.jpg",
@@ -30,6 +20,16 @@
    "discount": 90,
    "rating": "88",
    "url": "https://store.steampowered.com/app/1815570/"
+  },
+  {
+   "appid": "1371690",
+   "title": "GRAVEN",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1371690/capsule_616x353.jpg",
+   "final": "157 руб.",
+   "initial": "1050 руб.",
+   "discount": 85,
+   "rating": "54",
+   "url": "https://store.steampowered.com/app/1371690/"
   },
   {
    "appid": "242110",
@@ -68,7 +68,7 @@
    "final": "26 руб.",
    "initial": "435 руб.",
    "discount": 94,
-   "rating": "89",
+   "rating": "90",
    "url": "https://store.steampowered.com/app/626660/"
   },
   {
