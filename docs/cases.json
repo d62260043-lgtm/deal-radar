@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:52:58.592Z",
+ "updated": "2026-12-14T00:31:29.523Z",
  "items": [
   {
    "appid": "376300",
@@ -88,7 +88,7 @@
    "final": "286 руб.",
    "initial": "2869 руб.",
    "discount": 90,
-   "rating": "85",
+   "rating": "84",
    "url": "https://store.steampowered.com/app/1282100/"
   },
   {
@@ -100,6 +100,16 @@
    "discount": 90,
    "rating": "70",
    "url": "https://store.steampowered.com/app/1726120/"
+  },
+  {
+   "appid": "1234430",
+   "title": "Ad Infinitum",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1234430/capsule_616x353.jpg",
+   "final": "199,90 руб.",
+   "initial": "1999 руб.",
+   "discount": 90,
+   "rating": "76",
+   "url": "https://store.steampowered.com/app/1234430/"
   },
   {
    "appid": "544750",
@@ -230,16 +240,6 @@
    "discount": 85,
    "rating": "91",
    "url": "https://store.steampowered.com/app/3170/"
-  },
-  {
-   "appid": "557520",
-   "title": "Torn",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/557520/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "rating": "60",
-   "url": "https://store.steampowered.com/app/557520/"
   }
  ],
  "free": [
