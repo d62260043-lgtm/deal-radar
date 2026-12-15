@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-14T00:31:29.523Z",
+ "updated": "2026-12-15T06:07:46.067Z",
  "items": [
+  {
+   "appid": "282070",
+   "title": "This War of Mine",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/282070/capsule_616x353.jpg",
+   "final": "71 руб.",
+   "initial": "710 руб.",
+   "discount": 90,
+   "rating": "92",
+   "url": "https://store.steampowered.com/app/282070/"
+  },
+  {
+   "appid": "236730",
+   "title": "Anomaly 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/236730/capsule_616x353.jpg",
+   "final": "34 руб.",
+   "initial": "349 руб.",
+   "discount": 90,
+   "rating": "78",
+   "url": "https://store.steampowered.com/app/236730/"
+  },
+  {
+   "appid": "320300",
+   "title": "Car Mechanic Simulator 2015",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/320300/capsule_616x353.jpg",
+   "final": "42 руб.",
+   "initial": "710 руб.",
+   "discount": 94,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/320300/"
+  },
+  {
+   "appid": "294750",
+   "title": "Anomaly Defenders",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/294750/capsule_616x353.jpg",
+   "final": "38 руб.",
+   "initial": "385 руб.",
+   "discount": 90,
+   "rating": "75",
+   "url": "https://store.steampowered.com/app/294750/"
+  },
+  {
+   "appid": "330020",
+   "title": "Children of Morta",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/330020/capsule_616x353.jpg",
+   "final": "69 руб.",
+   "initial": "465 руб.",
+   "discount": 85,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/330020/"
+  },
+  {
+   "appid": "367450",
+   "title": "Poly Bridge",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/367450/capsule_616x353.jpg",
+   "final": "25 руб.",
+   "initial": "259 руб.",
+   "discount": 90,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/367450/"
+  },
   {
    "appid": "376300",
    "title": "GUILTY GEAR Xrd -SIGN-",
@@ -10,6 +70,36 @@
    "discount": 90,
    "rating": "92",
    "url": "https://store.steampowered.com/app/376300/"
+  },
+  {
+   "appid": "530950",
+   "title": "Tower 57",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/530950/capsule_616x353.jpg",
+   "final": "28 руб.",
+   "initial": "289 руб.",
+   "discount": 90,
+   "rating": "65",
+   "url": "https://store.steampowered.com/app/530950/"
+  },
+  {
+   "appid": "91200",
+   "title": "Anomaly: Warzone Earth",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/91200/capsule_616x353.jpg",
+   "final": "61 руб.",
+   "initial": "385 руб.",
+   "discount": 84,
+   "rating": "85",
+   "url": "https://store.steampowered.com/app/91200/"
+  },
+  {
+   "appid": "461950",
+   "title": "Beat Cop",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/461950/capsule_616x353.jpg",
+   "final": "34 руб.",
+   "initial": "349 руб.",
+   "discount": 90,
+   "rating": "70",
+   "url": "https://store.steampowered.com/app/461950/"
   },
   {
    "appid": "1815570",
@@ -30,6 +120,16 @@
    "discount": 85,
    "rating": "54",
    "url": "https://store.steampowered.com/app/1371690/"
+  },
+  {
+   "appid": "1190000",
+   "title": "Car Mechanic Simulator 2021",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1190000/capsule_616x353.jpg",
+   "final": "88 руб.",
+   "initial": "880 руб.",
+   "discount": 90,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/1190000/"
   },
   {
    "appid": "242110",
@@ -70,6 +170,16 @@
    "discount": 94,
    "rating": "90",
    "url": "https://store.steampowered.com/app/626660/"
+  },
+  {
+   "appid": "1149460",
+   "title": "ICARUS",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1149460/capsule_616x353.jpg",
+   "final": "140 руб.",
+   "initial": "1400 руб.",
+   "discount": 90,
+   "rating": "77",
+   "url": "https://store.steampowered.com/app/1149460/"
   },
   {
    "appid": "990630",
@@ -130,116 +240,6 @@
    "discount": 90,
    "rating": "67",
    "url": "https://store.steampowered.com/app/1730080/"
-  },
-  {
-   "appid": "1229240",
-   "title": "Chained Echoes",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1229240/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "rating": "89",
-   "url": "https://store.steampowered.com/app/1229240/"
-  },
-  {
-   "appid": "1095120",
-   "title": "Helheim Hassle",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1095120/capsule_616x353.jpg",
-   "final": "42 руб.",
-   "initial": "710 руб.",
-   "discount": 94,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/1095120/"
-  },
-  {
-   "appid": "1158890",
-   "title": "White Shadows",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1158890/capsule_616x353.jpg",
-   "final": "26 руб.",
-   "initial": "435 руб.",
-   "discount": 94,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/1158890/"
-  },
-  {
-   "appid": "64000",
-   "title": "Men of War: Assault Squad",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/64000/capsule_616x353.jpg",
-   "final": "46 руб.",
-   "initial": "465 руб.",
-   "discount": 90,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/64000/"
-  },
-  {
-   "appid": "1087760",
-   "title": "The Gunk",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1087760/capsule_616x353.jpg",
-   "final": "46 руб.",
-   "initial": "465 руб.",
-   "discount": 90,
-   "rating": "85",
-   "url": "https://store.steampowered.com/app/1087760/"
-  },
-  {
-   "appid": "410710",
-   "title": "System Shock: Enhanced Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/410710/capsule_616x353.jpg",
-   "final": "37 руб.",
-   "initial": "249 руб.",
-   "discount": 85,
-   "rating": "91",
-   "url": "https://store.steampowered.com/app/410710/"
-  },
-  {
-   "appid": "2060870",
-   "title": "Invincible Presents: Atom Eve",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2060870/capsule_616x353.jpg",
-   "final": "38 руб.",
-   "initial": "385 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/2060870/"
-  },
-  {
-   "appid": "1823930",
-   "title": "Wavetale",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1823930/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/1823930/"
-  },
-  {
-   "appid": "351970",
-   "title": "Tales of Zestiria",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/351970/capsule_616x353.jpg",
-   "final": "99 руб.",
-   "initial": "999 руб.",
-   "discount": 90,
-   "rating": "77",
-   "url": "https://store.steampowered.com/app/351970/"
-  },
-  {
-   "appid": "247080",
-   "title": "Crypt of the NecroDancer",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/247080/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/247080/"
-  },
-  {
-   "appid": "3170",
-   "title": "King's Bounty: Armored Princess",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3170/capsule_616x353.jpg",
-   "final": "69 руб.",
-   "initial": "465 руб.",
-   "discount": 85,
-   "rating": "91",
-   "url": "https://store.steampowered.com/app/3170/"
   }
  ],
  "free": [
