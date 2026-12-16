@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:06:19.520Z",
+ "updated": "2026-12-16T19:16:56.922Z",
  "items": [
   {
    "appid": "282070",
@@ -132,26 +132,6 @@
    "url": "https://store.steampowered.com/app/1190000/"
   },
   {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/1458300/"
-  },
-  {
-   "appid": "242110",
-   "title": "Joe Danger 2: The Movie",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/242110/capsule_616x353.jpg",
-   "final": "29 руб.",
-   "initial": "299 руб.",
-   "discount": 90,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/242110/"
-  },
-  {
    "appid": "1608230",
    "title": "Planet of Lana",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1608230/capsule_616x353.jpg",
@@ -192,16 +172,6 @@
    "url": "https://store.steampowered.com/app/1149460/"
   },
   {
-   "appid": "990630",
-   "title": "The Last Campfire",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/990630/capsule_616x353.jpg",
-   "final": "55 руб.",
-   "initial": "550 руб.",
-   "discount": 90,
-   "rating": "97",
-   "url": "https://store.steampowered.com/app/990630/"
-  },
-  {
    "appid": "1282100",
    "title": "Remnant II",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1282100/capsule_616x353.jpg",
@@ -222,16 +192,6 @@
    "url": "https://store.steampowered.com/app/1726120/"
   },
   {
-   "appid": "1234430",
-   "title": "Ad Infinitum",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1234430/capsule_616x353.jpg",
-   "final": "199,90 руб.",
-   "initial": "1999 руб.",
-   "discount": 90,
-   "rating": "76",
-   "url": "https://store.steampowered.com/app/1234430/"
-  },
-  {
    "appid": "544750",
    "title": "Soul Calibur VI",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/544750/capsule_616x353.jpg",
@@ -240,6 +200,46 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/544750/"
+  },
+  {
+   "appid": "1730080",
+   "title": "Beyond the Long Night",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1730080/capsule_616x353.jpg",
+   "final": "65 руб.",
+   "initial": "650 руб.",
+   "discount": 90,
+   "rating": "67",
+   "url": "https://store.steampowered.com/app/1730080/"
+  },
+  {
+   "appid": "263860",
+   "title": "SPACECOM",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/263860/capsule_616x353.jpg",
+   "final": "27 руб.",
+   "initial": "199 руб.",
+   "discount": 86,
+   "rating": "62",
+   "url": "https://store.steampowered.com/app/263860/"
+  },
+  {
+   "appid": "1095120",
+   "title": "Helheim Hassle",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1095120/capsule_616x353.jpg",
+   "final": "42 руб.",
+   "initial": "710 руб.",
+   "discount": 94,
+   "rating": "90",
+   "url": "https://store.steampowered.com/app/1095120/"
+  },
+  {
+   "appid": "1158890",
+   "title": "White Shadows",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1158890/capsule_616x353.jpg",
+   "final": "26 руб.",
+   "initial": "435 руб.",
+   "discount": 94,
+   "rating": "81",
+   "url": "https://store.steampowered.com/app/1158890/"
   }
  ],
  "free": [
