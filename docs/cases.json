@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:07:46.067Z",
+ "updated": "2026-12-16T04:06:19.520Z",
  "items": [
   {
    "appid": "282070",
@@ -132,6 +132,16 @@
    "url": "https://store.steampowered.com/app/1190000/"
   },
   {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "rating": "94",
+   "url": "https://store.steampowered.com/app/1458300/"
+  },
+  {
    "appid": "242110",
    "title": "Joe Danger 2: The Movie",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/242110/capsule_616x353.jpg",
@@ -230,16 +240,6 @@
    "discount": 90,
    "rating": "83",
    "url": "https://store.steampowered.com/app/544750/"
-  },
-  {
-   "appid": "1730080",
-   "title": "Beyond the Long Night",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1730080/capsule_616x353.jpg",
-   "final": "65 руб.",
-   "initial": "650 руб.",
-   "discount": 90,
-   "rating": "67",
-   "url": "https://store.steampowered.com/app/1730080/"
   }
  ],
  "free": [
