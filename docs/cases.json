@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T19:16:56.922Z",
+ "updated": "2026-12-17T15:36:46.755Z",
  "items": [
+  {
+   "appid": "2845310",
+   "title": "Hoodies Squad: Alcoholypse",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2845310/capsule_616x353.jpg",
+   "final": "568 руб.",
+   "initial": "800 руб.",
+   "discount": 29,
+   "rating": "67",
+   "url": "https://store.steampowered.com/app/2845310/"
+  },
   {
    "appid": "282070",
    "title": "This War of Mine",
@@ -122,6 +132,16 @@
    "url": "https://store.steampowered.com/app/1371690/"
   },
   {
+   "appid": "307960",
+   "title": "IL-2 Sturmovik: Battle of Stalingrad",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/307960/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "initial": "1999 руб.",
+   "discount": 85,
+   "rating": "79",
+   "url": "https://store.steampowered.com/app/307960/"
+  },
+  {
    "appid": "1190000",
    "title": "Car Mechanic Simulator 2021",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1190000/capsule_616x353.jpg",
@@ -220,26 +240,6 @@
    "discount": 86,
    "rating": "62",
    "url": "https://store.steampowered.com/app/263860/"
-  },
-  {
-   "appid": "1095120",
-   "title": "Helheim Hassle",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1095120/capsule_616x353.jpg",
-   "final": "42 руб.",
-   "initial": "710 руб.",
-   "discount": 94,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/1095120/"
-  },
-  {
-   "appid": "1158890",
-   "title": "White Shadows",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1158890/capsule_616x353.jpg",
-   "final": "26 руб.",
-   "initial": "435 руб.",
-   "discount": 94,
-   "rating": "81",
-   "url": "https://store.steampowered.com/app/1158890/"
   }
  ],
  "free": [
