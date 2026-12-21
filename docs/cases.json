@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:02:48.642Z",
+ "updated": "2026-12-21T18:37:20.278Z",
  "items": [
   {
    "appid": "2845310",
@@ -80,6 +80,16 @@
    "discount": 80,
    "rating": "97",
    "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "390290",
+   "title": "Bulb Boy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/390290/capsule_616x353.jpg",
+   "final": "35 руб.",
+   "initial": "350 руб.",
+   "discount": 90,
+   "rating": "89",
+   "url": "https://store.steampowered.com/app/390290/"
   },
   {
    "appid": "620",
@@ -230,16 +240,6 @@
    "discount": 90,
    "rating": "88",
    "url": "https://store.steampowered.com/app/233450/"
-  },
-  {
-   "appid": "413410",
-   "title": "Danganronpa: Trigger Happy Havoc",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/413410/capsule_616x353.jpg",
-   "final": "78 руб.",
-   "initial": "782 руб.",
-   "discount": 90,
-   "rating": "95",
-   "url": "https://store.steampowered.com/app/413410/"
   }
  ],
  "free": [
