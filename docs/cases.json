@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:37:20.278Z",
+ "updated": "2026-12-22T16:28:55.736Z",
  "items": [
   {
    "appid": "2845310",
@@ -8,7 +8,7 @@
    "final": "568 руб.",
    "initial": "800 руб.",
    "discount": 29,
-   "rating": "69",
+   "rating": "70",
    "url": "https://store.steampowered.com/app/2845310/"
   },
   {
@@ -182,6 +182,16 @@
    "url": "https://store.steampowered.com/app/241600/"
   },
   {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "rating": "90",
+   "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
    "appid": "323190",
    "title": "Frostpunk",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/323190/capsule_616x353.jpg",
@@ -230,16 +240,6 @@
    "discount": 90,
    "rating": "75",
    "url": "https://store.steampowered.com/app/332250/"
-  },
-  {
-   "appid": "233450",
-   "title": "Prison Architect",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/233450/capsule_616x353.jpg",
-   "final": "159 руб.",
-   "initial": "1599 руб.",
-   "discount": 90,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/233450/"
   }
  ],
  "free": [
