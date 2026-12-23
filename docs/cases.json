@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-22T16:28:55.736Z",
+ "updated": "2026-12-23T16:17:42.770Z",
  "items": [
-  {
-   "appid": "2845310",
-   "title": "Hoodies Squad: Alcoholypse",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2845310/capsule_616x353.jpg",
-   "final": "568 руб.",
-   "initial": "800 руб.",
-   "discount": 29,
-   "rating": "70",
-   "url": "https://store.steampowered.com/app/2845310/"
-  },
-  {
-   "appid": "4893850",
-   "title": "The Serena Villa Files",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4893850/capsule_616x353.jpg",
-   "final": "769 руб.",
-   "initial": "855 руб.",
-   "discount": 10,
-   "rating": "96",
-   "url": "https://store.steampowered.com/app/4893850/"
-  },
   {
    "appid": "632470",
    "title": "Disco Elysium - The Final Cut",
@@ -132,6 +112,16 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "rating": "48",
+   "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
    "appid": "1364100",
    "title": "Lacuna  A Sci-Fi Noir Adventure",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1364100/capsule_616x353.jpg",
@@ -182,16 +172,6 @@
    "url": "https://store.steampowered.com/app/241600/"
   },
   {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "rating": "90",
-   "url": "https://store.steampowered.com/app/773740/"
-  },
-  {
    "appid": "323190",
    "title": "Frostpunk",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/323190/capsule_616x353.jpg",
@@ -240,6 +220,26 @@
    "discount": 90,
    "rating": "75",
    "url": "https://store.steampowered.com/app/332250/"
+  },
+  {
+   "appid": "233450",
+   "title": "Prison Architect",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/233450/capsule_616x353.jpg",
+   "final": "159 руб.",
+   "initial": "1599 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/233450/"
+  },
+  {
+   "appid": "413410",
+   "title": "Danganronpa: Trigger Happy Havoc",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/413410/capsule_616x353.jpg",
+   "final": "78 руб.",
+   "initial": "782 руб.",
+   "discount": 90,
+   "rating": "95",
+   "url": "https://store.steampowered.com/app/413410/"
   }
  ],
  "free": [
