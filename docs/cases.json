@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:08:31.553Z",
+ "updated": "2026-12-25T16:13:55.550Z",
  "items": [
   {
    "appid": "632470",
@@ -60,6 +60,16 @@
    "discount": 80,
    "rating": "97",
    "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "rating": "48",
+   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "390290",
@@ -230,16 +240,6 @@
    "discount": 90,
    "rating": "95",
    "url": "https://store.steampowered.com/app/413410/"
-  },
-  {
-   "appid": "1054490",
-   "title": "Wingspan",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1054490/capsule_616x353.jpg",
-   "final": "79 руб.",
-   "initial": "799 руб.",
-   "discount": 90,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/1054490/"
   }
  ],
  "free": [
