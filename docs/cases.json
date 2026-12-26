@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:13:55.550Z",
+ "updated": "2026-12-26T15:31:05.641Z",
  "items": [
   {
    "appid": "632470",
@@ -38,8 +38,18 @@
    "final": "99 руб.",
    "initial": "999 руб.",
    "discount": 90,
-   "rating": "95",
+   "rating": "94",
    "url": "https://store.steampowered.com/app/1336490/"
+  },
+  {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "rating": "48",
+   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "3247030",
@@ -60,16 +70,6 @@
    "discount": 80,
    "rating": "97",
    "url": "https://store.steampowered.com/app/220/"
-  },
-  {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "rating": "48",
-   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "390290",
