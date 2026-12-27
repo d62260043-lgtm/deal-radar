@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:31:05.641Z",
+ "updated": "2026-12-27T15:51:20.312Z",
  "items": [
   {
    "appid": "632470",
@@ -42,16 +42,6 @@
    "url": "https://store.steampowered.com/app/1336490/"
   },
   {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "rating": "48",
-   "url": "https://store.steampowered.com/app/773740/"
-  },
-  {
    "appid": "3247030",
    "title": "Rhell: Warped Worlds and Troubled Times",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3247030/capsule_616x353.jpg",
@@ -70,6 +60,16 @@
    "discount": 80,
    "rating": "97",
    "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "1250760",
+   "title": "Far Away",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1250760/capsule_616x353.jpg",
+   "final": "220 руб.",
+   "initial": "490 руб.",
+   "discount": 55,
+   "rating": "94",
+   "url": "https://store.steampowered.com/app/1250760/"
   },
   {
    "appid": "390290",
@@ -208,7 +208,7 @@
    "final": "115 руб.",
    "initial": "1150 руб.",
    "discount": 90,
-   "rating": "91",
+   "rating": "90",
    "url": "https://store.steampowered.com/app/2442460/"
   },
   {
