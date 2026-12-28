@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:51:20.312Z",
+ "updated": "2026-12-28T19:45:04.230Z",
  "items": [
   {
    "appid": "632470",
@@ -62,16 +62,6 @@
    "url": "https://store.steampowered.com/app/220/"
   },
   {
-   "appid": "1250760",
-   "title": "Far Away",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1250760/capsule_616x353.jpg",
-   "final": "220 руб.",
-   "initial": "490 руб.",
-   "discount": 55,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/1250760/"
-  },
-  {
    "appid": "390290",
    "title": "Bulb Boy",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/390290/capsule_616x353.jpg",
@@ -80,6 +70,16 @@
    "discount": 90,
    "rating": "89",
    "url": "https://store.steampowered.com/app/390290/"
+  },
+  {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "rating": "94",
+   "url": "https://store.steampowered.com/app/1458300/"
   },
   {
    "appid": "620",
