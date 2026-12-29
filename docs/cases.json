@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:45:04.230Z",
+ "updated": "2026-12-29T16:56:55.676Z",
  "items": [
   {
    "appid": "632470",
@@ -72,16 +72,6 @@
    "url": "https://store.steampowered.com/app/390290/"
   },
   {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/1458300/"
-  },
-  {
    "appid": "620",
    "title": "Portal 2",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/620/capsule_616x353.jpg",
@@ -110,6 +100,16 @@
    "discount": 92,
    "rating": "93",
    "url": "https://store.steampowered.com/app/40800/"
+  },
+  {
+   "appid": "1171690",
+   "title": "Wayfinder",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1171690/capsule_616x353.jpg",
+   "final": "79 руб.",
+   "initial": "880 руб.",
+   "discount": 91,
+   "rating": "69",
+   "url": "https://store.steampowered.com/app/1171690/"
   },
   {
    "appid": "809230",
