@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:58:39.280Z",
+ "updated": "2027-01-01T17:06:26.286Z",
  "items": [
   {
    "appid": "1154030",
@@ -30,16 +30,6 @@
    "discount": 90,
    "rating": "86",
    "url": "https://store.steampowered.com/app/373420/"
-  },
-  {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "rating": "94",
-   "url": "https://store.steampowered.com/app/1458300/"
   },
   {
    "appid": "70",
@@ -240,6 +230,16 @@
    "discount": 90,
    "rating": "75",
    "url": "https://store.steampowered.com/app/332250/"
+  },
+  {
+   "appid": "233450",
+   "title": "Prison Architect",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/233450/capsule_616x353.jpg",
+   "final": "159 руб.",
+   "initial": "1599 руб.",
+   "discount": 90,
+   "rating": "88",
+   "url": "https://store.steampowered.com/app/233450/"
   }
  ],
  "free": [
