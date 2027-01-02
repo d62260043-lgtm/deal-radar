@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:06:26.286Z",
+ "updated": "2027-01-02T15:58:31.936Z",
  "items": [
   {
    "appid": "1154030",
@@ -222,6 +222,16 @@
    "url": "https://store.steampowered.com/app/2442460/"
   },
   {
+   "appid": "590970",
+   "title": "Hollow",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/590970/capsule_616x353.jpg",
+   "final": "41 руб.",
+   "initial": "419 руб.",
+   "discount": 90,
+   "rating": "35",
+   "url": "https://store.steampowered.com/app/590970/"
+  },
+  {
    "appid": "332250",
    "title": "The Next Penelope",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/332250/capsule_616x353.jpg",
@@ -230,16 +240,6 @@
    "discount": 90,
    "rating": "75",
    "url": "https://store.steampowered.com/app/332250/"
-  },
-  {
-   "appid": "233450",
-   "title": "Prison Architect",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/233450/capsule_616x353.jpg",
-   "final": "159 руб.",
-   "initial": "1599 руб.",
-   "discount": 90,
-   "rating": "88",
-   "url": "https://store.steampowered.com/app/233450/"
   }
  ],
  "free": [
